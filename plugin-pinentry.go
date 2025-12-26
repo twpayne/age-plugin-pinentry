@@ -13,7 +13,7 @@ import (
 )
 
 const usage = `age-plugin-pinentry is an age plugin that enables interactive
-passphrase-based encryption and decryption using GNU pinentry.`
+passphrase-based encryption and decryption using GnuPG's Pinentry.`
 
 func main() {
 	flag.Usage = func() { fmt.Fprintf(os.Stderr, "%s\n", usage) }
